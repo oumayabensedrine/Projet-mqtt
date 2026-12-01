@@ -1,0 +1,820 @@
+[
+    {
+        "id": "980256986ac0aacb",
+        "type": "tab",
+        "label": "Flux 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "flow_stm32",
+        "type": "tab",
+        "label": "STM32 Capteurs",
+        "disabled": false,
+        "info": "Reception MQTT, tableau de bord et sauvegarde Firebase"
+    },
+    {
+        "id": "7808e76dfdea2872",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "10.175.74.191",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ee54940c36c49aaa",
+        "type": "ui_tab",
+        "name": "STM32",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "7b2db028db11b2ab",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "8cd6eff3590ae080",
+        "type": "ui_tab",
+        "name": "",
+        "icon": "dashboard",
+        "disabled": true,
+        "hidden": false
+    },
+    {
+        "id": "2d095651ae47baa1",
+        "type": "ui_group",
+        "name": "Capteurs",
+        "tab": "ee54940c36c49aaa",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "broker_stm32",
+        "type": "mqtt-broker",
+        "name": "Broker MQTT",
+        "broker": "10.175.74.191",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ui_tab_stm32",
+        "type": "ui_tab",
+        "name": "STM32",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "ui_grp_stm32",
+        "type": "ui_group",
+        "name": "Capteurs",
+        "tab": "ui_tab_stm32",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0b6ab0ca4f3288fa",
+        "type": "mqtt in",
+        "z": "980256986ac0aacb",
+        "name": "",
+        "topic": "stm32/capteurs",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "7808e76dfdea2872",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 180,
+        "y": 180,
+        "wires": [
+            [
+                "4062ad2e663180c5",
+                "37b990a57334f7c2"
+            ]
+        ]
+    },
+    {
+        "id": "4062ad2e663180c5",
+        "type": "debug",
+        "z": "980256986ac0aacb",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "37b990a57334f7c2",
+        "type": "function",
+        "z": "980256986ac0aacb",
+        "name": "function 1",
+        "func": "   const d = msg.payload;\n   return [\n     { payload: d.temp },\n     [ { topic: \"X\", payload: d.acc[0] },  { topic: \"Y\", payload: d.acc[1] },  { topic: \"Z\", payload: d.acc[2] } ],\n     [ { topic: \"X\", payload: d.gyro[0] }, { topic: \"Y\", payload: d.gyro[1] }, { topic: \"Z\", payload: d.gyro[2] } ],\n     [ { topic: \"X\", payload: d.mag[0] },  { topic: \"Y\", payload: d.mag[1] },  { topic: \"Z\", payload: d.mag[2] } ],\n     { payload: new Date(d.ts * 1000).toLocaleString() }\n   ];\n",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 260,
+        "wires": [
+            [
+                "fa96f7343f1b6c37"
+            ],
+            [
+                "7b6d307f62d73921"
+            ],
+            [
+                "2e8801d0b8c5dca6"
+            ],
+            [
+                "da8499f99ecc60f6"
+            ],
+            [
+                "6644fb8643591b97"
+            ]
+        ]
+    },
+    {
+        "id": "fa96f7343f1b6c37",
+        "type": "ui_gauge",
+        "z": "980256986ac0aacb",
+        "name": "",
+        "group": "2d095651ae47baa1",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "50",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 890,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "7b6d307f62d73921",
+        "type": "ui_chart",
+        "z": "980256986ac0aacb",
+        "name": "",
+        "group": "2d095651ae47baa1",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "label": "Accéléromètre (g)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 910,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2e8801d0b8c5dca6",
+        "type": "ui_chart",
+        "z": "980256986ac0aacb",
+        "name": "",
+        "group": "2d095651ae47baa1",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Gyroscope (dps)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 900,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "da8499f99ecc60f6",
+        "type": "ui_chart",
+        "z": "980256986ac0aacb",
+        "name": "",
+        "group": "2d095651ae47baa1",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "Magnétomètre (G)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 910,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6644fb8643591b97",
+        "type": "ui_text",
+        "z": "980256986ac0aacb",
+        "group": "2d095651ae47baa1",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Dernière mesure",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 910,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in",
+        "type": "mqtt in",
+        "z": "flow_stm32",
+        "name": "stm32/capteurs",
+        "topic": "stm32/capteurs",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "broker_stm32",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "fn_dash",
+                "dbg_mqtt",
+                "dly_fb"
+            ]
+        ]
+    },
+    {
+        "id": "dbg_mqtt",
+        "type": "debug",
+        "z": "flow_stm32",
+        "name": "MQTT recu",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 370,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "fn_dash",
+        "type": "function",
+        "z": "flow_stm32",
+        "name": "Separer mesures",
+        "func": "const d = msg.payload;\nif (!d || !d.acc || !d.gyro || !d.mag) { return null; }\nreturn [\n  { payload: d.temp },\n  [ { topic: \"X\", payload: d.acc[0] },  { topic: \"Y\", payload: d.acc[1] },  { topic: \"Z\", payload: d.acc[2] } ],\n  [ { topic: \"X\", payload: d.gyro[0] }, { topic: \"Y\", payload: d.gyro[1] }, { topic: \"Z\", payload: d.gyro[2] } ],\n  [ { topic: \"X\", payload: d.mag[0] },  { topic: \"Y\", payload: d.mag[1] },  { topic: \"Z\", payload: d.mag[2] } ],\n  { payload: new Date().toLocaleString() }\n];",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 200,
+        "wires": [
+            [
+                "g_temp"
+            ],
+            [
+                "c_acc"
+            ],
+            [
+                "c_gyro"
+            ],
+            [
+                "c_mag"
+            ],
+            [
+                "t_date"
+            ]
+        ]
+    },
+    {
+        "id": "g_temp",
+        "type": "ui_gauge",
+        "z": "flow_stm32",
+        "name": "Temperature",
+        "group": "ui_grp_stm32",
+        "order": 1,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Temperature",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 50,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 700,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "c_acc",
+        "type": "ui_chart",
+        "z": "flow_stm32",
+        "name": "Accelerometre (g)",
+        "group": "ui_grp_stm32",
+        "order": 3,
+        "width": 12,
+        "height": 6,
+        "label": "Accelerometre (g)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "En attente de données...",
+        "dot": false,
+        "ymin": "-2",
+        "ymax": "2",
+        "removeOlder": 5,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5",
+            "#8c564b"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 700,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c_gyro",
+        "type": "ui_chart",
+        "z": "flow_stm32",
+        "name": "Gyroscope (dps)",
+        "group": "ui_grp_stm32",
+        "order": 3,
+        "width": 12,
+        "height": 6,
+        "label": "Gyroscope (dps)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "En attente de données...",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 5,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5",
+            "#8c564b"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 700,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c_mag",
+        "type": "ui_chart",
+        "z": "flow_stm32",
+        "name": "Magnetometre (G)",
+        "group": "ui_grp_stm32",
+        "order": 3,
+        "width": 12,
+        "height": 6,
+        "label": "Magnetometre (G)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "En attente de données...",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 5,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5",
+            "#8c564b"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 700,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "t_date",
+        "type": "ui_text",
+        "z": "flow_stm32",
+        "group": "ui_grp_stm32",
+        "order": 2,
+        "width": 6,
+        "height": 4,
+        "name": "Derniere mesure",
+        "label": "Derniere mesure recue",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 700,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "dly_fb",
+        "type": "delay",
+        "z": "flow_stm32",
+        "name": "1 mesure / 10 s",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "10",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 360,
+        "y": 420,
+        "wires": [
+            [
+                "fn_fb"
+            ]
+        ]
+    },
+    {
+        "id": "fn_fb",
+        "type": "function",
+        "z": "flow_stm32",
+        "name": "Preparer Firebase",
+        "func": "const d = msg.payload;\nif (!d || typeof d !== 'object') { return null; }\nd.recu_le = new Date().toISOString();\nmsg.payload = d;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 420,
+        "wires": [
+            [
+                "http_fb"
+            ]
+        ]
+    },
+    {
+        "id": "http_fb",
+        "type": "http request",
+        "z": "flow_stm32",
+        "name": "Envoi Firebase (POST)",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "https://mqtt-9e8b4-default-rtdb.firebaseio.com/capteurs.json",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 840,
+        "y": 420,
+        "wires": [
+            [
+                "dbg_fb"
+            ]
+        ]
+    },
+    {
+        "id": "dbg_fb",
+        "type": "debug",
+        "z": "flow_stm32",
+        "name": "Reponse Firebase",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1070,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "06c90b5c49ea2c2c",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
